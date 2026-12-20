@@ -28,4 +28,4 @@ Text is sent only when you translate, and only the text being translated: with t
 
 Stored locally only (chrome.storage.local): settings, your API keys (AES-GCM encrypted, not readable by web pages), a translation cache and this month's usage counters. Removing the extension deletes them. No tracking, analytics, ads, or selling or sharing of data.
 
-Contact: （請填你的聯絡信箱 / your contact email）
+Contact: ysj279632@gmail.com
